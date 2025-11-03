@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- DaisyUI & Tailwind CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- font awesome cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <!-- h-[100vh] -->
+  <body class="bg-[#EEEEEE] ">
+    <nav
+      class="bg-gray-50 pl-5 pr-5 flex justify-between items-center
+       max-w-lg mx-auto border-b-1 border-gray-300 p-3"
+    >
+      <!-- 1-box -->
+      <div class="flex items-center">
+        <div>
+          <img src="./image/Vector.png" alt="" />
+        </div>
+        <div>
+          <p class="font-extrabold text-2xl">$45000</p>
+          <p class="text-lg text-gray-500">Available Balance</p>
+        </div>
+      </div>
+      <!-- 2-box -->
+      <div>
+        <button class="btn">
+          <i class="fa-solid fa-right-from-bracket"></i>Log Out
+        </button>
+      </div>
+    </nav>
+    <main class="max-w-lg mx-auto">
+      <!-- welcome section -->
+      <section class="bg-white pl-5 pr-5 pt-11">
+        <p class="font-extrabold text-2xl">🔥 Welcome to Payooo!</p>
+        <p class="font-normal text-lg text-gray-700 pt-2">
+          Enjoy easy and convenient financial services with us. Cashout charge
+          is low and
+        </p>
+      </section>
+      <!-- payment section -->
+      <section class="bg-white pl-5 pr-5 pt-11 pb-5 rounded-b-2xl">
+        <!-- 1st row 3 -->
+        <div class="flex justify-center items-center gap-5 pb-5">
+          <!-- 1 -->
+          <div class="card bg-base-100 w-35 h-22 shadow-sm pb-3">
+            <figure class="px-10 pt-10">
+              <img src="./image/wallet 1.png" alt="" />
+            </figure>
+            <div>
+              <p class="text-center">Add Money</p>
+            </div>
+          </div>
+          <!-- 2/ -->
+          <div class="card bg-base-100 w-35 h-22 shadow-sm pb-3">
+            <figure class="px-10 pt-10">
+              <img src="./image/send 1.png" alt="" />
+            </figure>
+            <div>
+              <p class="text-center">Cashout</p>
+            </div>
+          </div>
+          <!-- 3 -->
+          <div class="card bg-base-100 w-35 h-22 shadow-sm pb-3">
+            <figure class="px-10 pt-10">
+              <img src="./image/wallet 1.png" alt="" />
+            </figure>
+            <div>
+              <p class="text-center">Transfer Money</p>
+            </div>
+          </div>
+        </div>
+        <!-- 2nd row -->
+        <div class="flex justify-center items-center gap-5">
+          <!-- 1 -->
+          <div class="card bg-base-100 w-35 h-22 shadow-sm pb-3">
+            <figure class="px-10 pt-10">
+              <img src="./image/wallet 1.png" alt="" />
+            </figure>
+            <div>
+              <p class="text-center">Get Bonus</p>
+            </div>
+          </div>
+          <!-- 2/ -->
+          <div class="card bg-base-100 w-35 h-22 shadow-sm pb-3">
+            <figure class="px-10 pt-10">
+              <img src="./image/wallet 1.png" alt="" />
+            </figure>
+            <div>
+              <p class="text-center">Pay Bill</p>
+            </div>
+          </div>
+          <!-- 3 -->
+          <div class="card bg-base-100 w-35 h-22 shadow-sm pb-3">
+            <figure class="px-10 pt-10">
+              <img src="./image/wallet 1.png" alt="" />
+            </figure>
+            <div>
+              <p class="text-center">Transactions</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- from section -->
+      <section>
+        <p class="font-semibold text-3xl pl-6 pt-7 pb-3">Add Money</p>
+      </section>
+      <!-- from -->
+      <section class="bg-white mr-10 ml-10 rounded-md ">
+        <div class="">
+          <div class="pl-7 pt-5 font-semibold text-2xl text-gray-700">
+            <p>Select A Bank</p>
+            <!-- 1 -->
+           <div class="pl-4">
+             <form action="" class="bg-white rounded-md ">
+              <select class="  select bg-white rounded-2xl mt-4">
+                <option >Select back</option>
+                <option>JB Bank</option>
+                <option>AB Bank</option>
+                <option>City Bank</option>
+              </select>
+            </form>
+           </div>
+          </div>
+        </div>
+        <!-- 2 -->
+          <div class="bg-white rounded-2xl mt-4 pl-14">
+          <label class="mt-4 font-bold bg-white rounded-2xl ">
+            Bank Account Number</label><br />
+          <input
+            type="text"
+            placeholder="Enter 11 digit account number"
+            id="pin_number"
+            class="input bg-white mt-2 mb-5 w-80"
+          />
+        </div>
+        <!-- 3 -->
+         <div class="bg-white rounded-2xl mt-4 pl-14">
+          <label class="mt-4 font-bold bg-white rounded-2xl ">
+            Amount to Add</label><br />
+          <input
+            type="text"
+            placeholder="Add Amount to withdraw"
+            id="pin_number"
+            class="input bg-white mt-2 mb-5 w-80"
+          />
+        </div>
+        <!-- 4 -->
+         <div class="bg-white rounded-2xl mt-4 pl-14">
+          <label class="mt-4 font-bold bg-white rounded-2xl ">
+           Pin Number</label><br />
+          <input
+            type="text"
+            placeholder="Enter 4 digit pin number"
+            id="pin_number"
+            class="input bg-white mt-2 mb-5 w-80"
+          />
+        </div>
+      <div class="text-center">
+         <button class=" bg-blue-700 w-96  mt-8 mb-7 h-14 rounded-3xl 
+       text-white font-semibold text-xl  
+        ">Add Money</button>
+      </div>
+
+      </section>
+    </main>
+    <script src="./js/home.js"></script>
+  </body>
+</html>

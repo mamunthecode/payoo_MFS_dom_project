@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payoo-MFS</title>
+
+    <!-- DaisyUI & Tailwind CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body>
+    <main class="bg-[#EEEEEE] h-[100vh] flex flex-col justify-center items-center">
+      <div class="h-40 w-80 bg-[url('/image/rt.png')] bg-cover flex justify-center items-center">
+        <img src="./image/Vector.png" alt="Payoo Logo" />
+      </div>
+
+      <form class="bg-white rounded-md p-9">
+        <div>
+          <label class="font-bold">Mobile Number</label><br />
+          <input
+            type="text"
+            placeholder="Enter your number"
+            id="mobile_number"
+            class="input bg-[#EEEEEE] mt-2 mb-3 w-60"
+          />
+        </div>
+
+        <div>
+          <label class="mt-4 font-bold">4 Digit Pin</label><br />
+          <input
+            type="text"
+            placeholder="Enter 4 Digit Pin"
+            id="pin_number"
+            class="input bg-[#EEEEEE] mt-2 mb-5 w-60"
+          />
+        </div>
+
+        <button id="logginButton" type="button" class="btn btn-primary w-60">
+          Login
+        </button>
+      </form>
+
+      <!-- JS File -->
+      <script src="js/script.js"></script>
+    </main>
+  </body>
+</html>
